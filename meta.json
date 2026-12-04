@@ -1,0 +1,31 @@
+{
+ "id": "w106",
+ "repo": "kanpyonoontokinokisainomiyano-utaawase",
+ "repository": "https://github.com/boku-kai/kanpyonoontokinokisainomiyano-utaawase",
+ "title": "寛平御時后宮歌合",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Poetry_Match_Kanpyo.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/Poetry_Match_Kanpyo.jpg",
+   "width": 1153,
+   "height": 549,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "[1]",
+   "description": "Poems from the Poetry Match Held by the Empress in the Kanpyō era (寛平御時后宮歌合, kanpyō no ontoki kisai no miya utaawase)",
+   "date": "11th centurydate QS:P,+1050-00-00T00:00:00Z/7"
+  }
+ ],
+ "books": []
+}
